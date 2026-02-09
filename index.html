@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DR Horton Referral Rewards Program</title>
+  <style>
+    :root{
+      --navy:#0F2A44;
+      --navy2:#1E3A5F;
+      --bg:#F5F7FA;
+      --text:#0b1220;
+      --muted:#5b677a;
+      --card:#ffffff;
+      --shadow: 0 10px 30px rgba(16,24,40,.10);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial, Helvetica, sans-serif;color:var(--text);background:var(--bg)}
+    .wrap{max-width:980px;margin:0 auto;padding:24px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{height:34px;display:block}
+    .hero{background:linear-gradient(180deg, rgba(15,42,68,.08), rgba(255,255,255,1));
+      border-radius:24px; padding:34px; position:relative; overflow:hidden; box-shadow:var(--shadow)}
+    .hero:after{
+      content:""; position:absolute; inset:-40px -80px auto auto; width:520px; height:520px;
+      background:radial-gradient(circle at 30% 30%, rgba(15,42,68,.18), transparent 60%);
+      transform:rotate(12deg);
+    }
+    h1{margin:0 0 10px;font-size:40px;letter-spacing:-.5px}
+    .sub{margin:0 0 16px;color:var(--muted);font-size:18px;max-width:720px}
+    .btns{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      padding:12px 16px;border-radius:12px;border:1px solid transparent;cursor:pointer;
+      font-weight:700;text-decoration:none;display:inline-block
+    }
+    .btn.primary{background:var(--navy);color:#fff}
+    .btn.secondary{background:#fff;border-color:rgba(15,42,68,.25);color:var(--navy)}
+    .section{margin-top:26px}
+    .section h2{margin:0 0 10px;font-size:22px;color:var(--navy)}
+    .lead{margin:0;color:var(--muted);line-height:1.6}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    @media (max-width:860px){.grid3{grid-template-columns:1fr}}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;border-left:6px solid var(--navy)}
+    .card .kicker{font-weight:800;color:var(--navy2);margin-bottom:6px}
+    .card .txt{color:var(--muted);line-height:1.4}
+    .reward{margin-top:10px;font-size:22px;font-weight:900;color:#0a7a3a}
+    .form{background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:22px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:860px){.row{grid-template-columns:1fr}}
+    label{display:block;font-size:12px;color:var(--muted);margin:10px 0 6px}
+    input, textarea{
+      width:100%;padding:12px 12px;border-radius:12px;border:1px solid rgba(16,24,40,.15);
+      outline:none;font-size:14px;background:#fff
+    }
+    textarea{min-height:110px;resize:vertical}
+    .check{display:flex;gap:10px;align-items:flex-start;margin-top:12px;color:var(--muted);font-size:13px}
+    .check input{width:auto;margin-top:3px}
+    .cta{
+      margin-top:18px;background:var(--navy);color:#fff;border-radius:24px;padding:18px 20px;
+      display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap
+    }
+    .cta strong{font-size:18px}
+    footer{margin:24px 0 10px;color:var(--muted);font-size:12px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <img class="logo" src="DRH_LOGO.png" alt="DR Horton logo" />
+      <img class="logo" src="F4B_LOGO.png" alt="Fusion4Branding logo" />
+    </div>
+
+    <section class="hero" id="top">
+      <h1>DR Horton Referral Rewards Program</h1>
+      <p class="sub">Help us connect with new DR Horton locations—and get rewarded.</p>
+      <div class="btns">
+        <a class="btn primary" href="#referral-form">Submit a Referral</a>
+        <a class="btn secondary" href="#how">How it Works</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="lead">
+        We value our relationships with the DR Horton locations we currently support.
+        If you know another location or market that could benefit from our services, we would love an introduction.
+      </p>
+    </section>
+
+    <section class="section" id="how">
+      <h2>How it works</h2>
+      <div class="grid3">
+        <div class="card">
+          <div class="kicker">Tier 1 — Refer</div>
+          <div class="txt">Refer a new DR Horton location or market</div>
+          <div class="reward">$50 Amazon Gift Card</div>
+        </div>
+        <div class="card">
+          <div class="kicker">Tier 2 — Meeting</div>
+          <div class="txt">If we are able to schedule an introductory meeting</div>
+          <div class="reward">$100 Amazon Gift Card</div>
+        </div>
+        <div class="card">
+          <div class="kicker">Tier 3 — Order</div>
+          <div class="txt">If your referral places an order</div>
+          <div class="reward">$200 Amazon Gift Card</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="referral-form">
+      <h2>Submit a Referral</h2>
+      <div class="form">
+        <form>
+          <div class="row">
+            <div>
+              <label>Your Name *</label>
+              <input required />
+            </div>
+            <div>
+              <label>Your Email *</label>
+              <input type="email" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label>Your DR Horton Location/Market *</label>
+              <input required />
+            </div>
+            <div>
+              <label>Your Phone (optional)</label>
+              <input />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label>Referred Location/Market Name *</label>
+              <input required />
+            </div>
+            <div>
+              <label>Referral Contact Name *</label>
+              <input required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label>Referral Email *</label>
+              <input type="email" required />
+            </div>
+            <div>
+              <label>Referral Phone (optional)</label>
+              <input />
+            </div>
+          </div>
+
+          <label>Notes (optional)</label>
+          <textarea placeholder="Best time to reach them, context, etc."></textarea>
+
+          <div class="check">
+            <input type="checkbox" required />
+            <div>I confirm I have permission to share this contact information.</div>
+          </div>
+
+          <div style="margin-top:14px;">
+            <button class="btn primary" type="submit">Submit Referral</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="cta">
+        <div>
+          <strong>Put us to work!</strong><br />
+          Reach out to your dedicated account manager today to submit a referral or learn more.
+        </div>
+        <a class="btn secondary" href="#top">Back to top</a>
+      </div>
+    </section>
+
+    <footer>
+      Valid for DR Horton locations currently working with Fusion4Branding. Contact your dedicated account manager for details.
+    </footer>
+  </div>
+</body>
+</html>
